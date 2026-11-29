@@ -1,0 +1,5 @@
+mask,n_cells,err_ellipse_pct_mean,err_ellipse_pct_std,err_tip_pct_mean,err_tip_pct_std,err_slices_pct_mean,err_slices_pct_std
+gt,913,0.6,1.0,1.1,1.6,-0.3,0.5
+yolo,913,73.2,14.8,75.6,23.1,72.1,14.4
+ero1,913,53.8,12.9,55.9,19.9,52.7,12.6
+ero2,913,35.8,11.3,37.7,18.2,34.8,11.1
